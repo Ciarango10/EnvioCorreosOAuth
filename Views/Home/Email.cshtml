@@ -1,0 +1,43 @@
+﻿@{
+    ViewBag.Title = "Email";
+}
+
+<link href="~/css/email.css" rel="stylesheet" />
+<input style="display:none">
+<input type="password" style="display:none">
+
+<button class="btn btn-danger" id="logout">Cerrar sesión</button>
+<div>
+    <div id="gvEmails"></div>
+</div>
+
+<div id="winEmailPrueba" style="display:none;">
+    <h2>Enviar Correo de prueba</h2>
+
+    <input type="email" id="txtDestinatario" required placeholder="correo@ejemplo.com">
+    <input type="text" id="txtAsunto" required placeholder="Asunto del correo">
+    <textarea id="txtBody" required placeholder="Escribe tu mensaje aquí"></textarea>
+    <p id="email-status"></p>
+
+    <button id="btnEnviarEmailPrueba" class="btn btn-primary my-1">Enviar</button>
+</div>
+
+<div id="winSelectEmail" style="display:none;">
+    <div class="services">
+        <div class="service-card" id="gmailLogin">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Gmail_icon_%282020%29.svg" alt="Gmail">
+            <h3>Enviar Notificación por Correo</h3>
+            <p>Envía notificaciones por correo electrónico a un cliente o a ti mismo al instante. ¡El correo se enviará automáticamente a través de Gmail!</p>
+        </div>
+
+        <div class="service-card" id="outlookLogin">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Microsoft_Office_Outlook_%282018%E2%80%93present%29.svg/512px-Microsoft_Office_Outlook_%282018%E2%80%93present%29.svg.png" alt="Outlook">
+            <h3>Enviar Notificación por Correo</h3>
+            <p>Envía notificaciones por correo electrónico a un cliente o a ti mismo al instante. ¡El correo se enviará automáticamente a través de Outlook!</p>
+        </div>
+    </div>
+</div>
+
+@section scripts {
+    <script src="~/js/adminEmail.js"></script>
+}

@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35806.99 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GmailOAuth2.0", "GmailOAuth2.0.csproj", "{7D83CDB2-38DD-4D1D-A26C-A456D20EF455}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7D83CDB2-38DD-4D1D-A26C-A456D20EF455}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7D83CDB2-38DD-4D1D-A26C-A456D20EF455}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7D83CDB2-38DD-4D1D-A26C-A456D20EF455}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7D83CDB2-38DD-4D1D-A26C-A456D20EF455}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9B860B34-3B95-41F6-A72B-C1A5EFEAADE1}
+	EndGlobalSection
+EndGlobal
